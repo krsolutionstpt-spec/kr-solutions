@@ -1,0 +1,32 @@
+type http_request_result = 
+ record {
+   body: blob;
+   headers: vec http_header;
+   status: nat;
+ };
+type http_header = 
+ record {
+   name: text;
+   value: text;
+ };
+type TransformationOutput = 
+ record {
+   body: blob;
+   headers: vec http_header;
+   status: nat;
+ };
+type TransformationInput = 
+ record {
+   context: blob;
+   response: http_request_result;
+ };
+type DiagnosisResult = 
+ record {
+   category: text;
+   immediate_advice: text;
+   probable_cause: text;
+ };
+service : {
+  diagnoseProblem: (symptom: text) -> (DiagnosisResult);
+  transform: (input: TransformationInput) -> (TransformationOutput) query;
+}

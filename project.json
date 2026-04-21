@@ -1,0 +1,19 @@
+{
+  "overview": "KR Solutions is a professional IT services business website for Tirupati, India. It showcases sales and repair services for desktops, laptops, printers, CCTV systems, networking, and UPS — with an AI-powered diagnosis tool that helps customers describe their IT problems and get instant analysis.",
+  "features": [
+    "Full business website with hero, services grid, and contact footer",
+    "AI-powered IT diagnosis — describe your problem and get instant analysis",
+    "Service booking form with auto-fill from AI diagnosis results",
+    "Contact info, business hours, and Google Maps link",
+    "Mobile-responsive design with sticky navigation"
+  ],
+  "category": "business",
+  "tags": [
+    "it-services",
+    "business-website",
+    "ai-diagnosis",
+    "repair-shop",
+    "tirupati"
+  ],
+  "last_updated": "2026-04-21T06:24:57.600Z"
+}
